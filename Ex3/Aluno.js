@@ -12,7 +12,7 @@ class Aluno{
     }
 
     getMatricula(){
-        return this.cargo;
+        return this.matricula;
     }
 
     getNotaFinal(){
@@ -35,5 +35,5 @@ let aluno = [
     new Aluno("Julia", "0404")
 ]
 
-aluno[0].setNotaFinal(9);
+aluno[0].setNotaFinal(0);
 console.log(aluno[0]);
